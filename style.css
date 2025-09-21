@@ -1,0 +1,75 @@
+/* Общие стили */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f0f4f8;
+}
+
+/* Header */
+.header {
+  background-color: #4a76a8;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  font-size: 28px;
+  font-weight: bold;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+}
+
+/* Navigation bar */
+.nav {
+  background-color: #35577d;
+  overflow: hidden;
+  padding: 10px 0;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.nav a {
+  float: left;
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.nav a:hover {
+  background-color: #4a76a8;
+}
+
+/* Sidebar */
+.sidebar {
+  float: left;
+  width: 25%;
+  background-color: #dce6f1;
+  padding: 15px;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+  margin-top: 10px;
+}
+
+.sidebar ul {
+  list-style-type: square;
+  padding-left: 20px;
+}
+
+/* Main content */
+.main {
+  float: right;
+  width: 70%;
+  background-color: #ffffff;
+  padding: 15px;
+  box-shadow: 2px 2px 5px rgba(0,0,0,0.1);
+  margin-top: 10px;
+}
+
+/* Footer */
+.footer {
+  clear: both;
+  background-color: #4a76a8;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+  box-shadow: 0 -2px 5px rgba(0,0,0,0.2);
+}
